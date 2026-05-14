@@ -1,0 +1,66 @@
+
+#uappiMasterGoogle *{box-sizing:border-box}
+#uappiMasterGoogle{
+ position:fixed;
+ right:12px;
+ bottom:12px;
+ width:410px;
+ max-height:94vh;
+ overflow:auto;
+ z-index:2147483647;
+ background:#111827;
+ color:white;
+ font-family:Arial,sans-serif;
+ border-radius:18px;
+ padding:14px;
+ box-shadow:0 20px 70px rgba(0,0,0,.55);
+ cursor:move;
+}
+#uappiMasterGoogle h2{font-size:18px;margin:0 0 10px}
+#uappiMasterGoogle button,#uappiMasterGoogle select{
+ width:100%;
+ padding:9px;
+ margin:4px 0;
+ border:0;
+ border-radius:10px;
+ color:white;
+ font-weight:bold;
+ cursor:pointer;
+}
+#uappiMasterGoogle select{
+ background:#1f2937;
+ border:1px solid #4b5563;
+}
+#uappiMasterGoogle textarea{
+ width:100%;
+ height:110px;
+ resize:vertical;
+ border:0;
+ border-radius:10px;
+ padding:8px;
+ margin:6px 0;
+ font-size:11px;
+ font-family:Arial,sans-serif;
+}
+.green{background:#16a34a}
+.blue{background:#2563eb}
+.red{background:#dc2626}
+.gray{background:#374151}
+.card{
+ background:#ffffff18;
+ padding:10px;
+ border-radius:10px;
+ margin-bottom:8px;
+ font-size:13px;
+ line-height:1.35;
+}
+#logs{
+ height:230px;
+ overflow:auto;
+ background:#00000055;
+ padding:8px;
+ border-radius:10px;
+ font-size:11px;
+ line-height:1.4;
+ margin-top:8px;
+}

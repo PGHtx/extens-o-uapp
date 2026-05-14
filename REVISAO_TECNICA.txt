@@ -1,0 +1,15 @@
+REVISAO TECNICA UAPPI MASTER v12.0
+
+manifest_v3: OK
+modes: OK
+sources: OK
+strict_title: OK
+strict_canonical: OK
+strict_description: OK
+category_force: OK
+anti_jump: OK
+no_arrow_pagination: OK
+txt_parser: OK
+report_export: OK
+brace_balance: OK
+paren_balance: OK

@@ -1,0 +1,24 @@
+
+UAPPI MASTER GOOGLE v12.0
+
+Como usar:
+
+1. Instale a extensão.
+2. Abra a Uappi.
+3. Abra o painel.
+4. Escolha:
+   - Somente auditar
+   - Auditar + corrigir
+5. Escolha:
+   - Varrer lista/páginas
+   - Corrigir por TXT
+6. Clique Iniciar.
+
+Para corrigir por TXT:
+- Cole o TXT da auditoria na caixa.
+- Clique Carregar TXT.
+- Clique Iniciar.
+
+Arquivos importantes dentro do ZIP:
+- LOGICA_E_REVISAO.txt
+- REVISAO_TECNICA.txt

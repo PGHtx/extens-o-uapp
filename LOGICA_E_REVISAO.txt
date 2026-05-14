@@ -1,0 +1,75 @@
+
+UAPPI MASTER GOOGLE v12.0 - LÓGICA E REVISÃO
+
+OBJETIVO
+Auditar e corrigir os principais pontos de SEO Google dos produtos Uappi:
+- Title
+- Link canonical
+- Google Description
+- Categoria Google Casa e jardim
+
+MODOS
+1. Somente auditar
+   - Entra nos produtos.
+   - Verifica campos.
+   - Não altera nada.
+   - Exporta relatório TXT.
+
+2. Auditar + corrigir
+   - Verifica campos.
+   - Corrige campos necessários.
+   - Salva.
+   - Valida novamente e registra pendências.
+
+3. Corrigir por TXT
+   - Usuário cola TXT da auditoria.
+   - Extensão extrai somente IDs no formato ID: 1234.
+   - Corrige somente esses IDs.
+
+FONTE
+1. Lista/páginas
+   - Captura IDs da lista atual.
+   - Processa produto por produto.
+   - Só muda página quando a fila acaba.
+   - Anti-pulo compara página atual vs página esperada.
+
+2. TXT
+   - Não navega por páginas.
+   - Abre diretamente editar-google/{id} para cada ID do TXT.
+
+CAMPOS
+1. Title
+   - Campo travado pelo label EXATO "Title".
+   - Recebe somente o Nome do Produto.
+   - Não aceita fallback para Google Description.
+
+2. Link canonical
+   - Campo travado pelo label EXATO "Link canonical".
+   - Recebe domínio + slug do Nome do Produto.
+   - Não usa score genérico.
+
+3. Google Description
+   - Campo travado pelo label EXATO "Google Description".
+   - Sempre substitui pela description gerada pelo Nome do Produto.
+   - Limite de 155 caracteres.
+
+4. Categoria Google
+   - Usa lógica FORCE validada na v10.15.
+   - Procura linha real "Casa e jardim".
+   - Tenta clique no elemento, pai, li/a/div e por coordenada.
+   - Confirma pelo breadcrumb quando possível.
+
+SEGURANÇA
+- Sem fallback cruzado entre Title, Canonical e Description.
+- Não usa URL do produto para calcular página.
+- Não procura seta >.
+- Não troca página antes de terminar a fila.
+- Exporta relatório com corrigidos, erros, avisos e falhas técnicas.
+
+REVISÃO TÉCNICA
+- Manifest V3.
+- IDs internos únicos.
+- Painel próprio.
+- Ícone próprio.
+- Relatório TXT.
+- Balanceamento básico de chaves/parênteses validado no build.
